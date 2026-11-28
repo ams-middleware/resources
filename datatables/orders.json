@@ -547,6 +547,34 @@
       "defaultHidden": true
     },
     {
+      "id": "last_tracking_status",
+      "labelKey": "Order col last tracking status",
+      "renderer": "text",
+      "path": "courier.last_tracking.status",
+      "width": 200,
+      "defaultHidden": true,
+      "visibilityLabelKey": "Order col last tracking status vis"
+    },
+    {
+      "id": "last_tracking_description",
+      "labelKey": "Order col last tracking description",
+      "renderer": "text",
+      "path": "courier.last_tracking.description",
+      "width": 160,
+      "defaultHidden": true,
+      "visibilityLabelKey": "Order col last tracking description vis"
+    },
+    {
+      "id": "last_tracking_emitted_at",
+      "labelKey": "Order col last tracking emitted at",
+      "renderer": "datetime",
+      "path": "courier.last_tracking.emitted_at",
+      "width": 150,
+      "center": true,
+      "defaultHidden": true,
+      "visibilityLabelKey": "Order col last tracking emitted at vis"
+    },
+    {
       "id": "chat_status",
       "labelKey": "Chat",
       "renderer": "badge",
