@@ -549,11 +549,72 @@
     {
       "id": "last_tracking_status",
       "labelKey": "Order col last tracking status",
-      "renderer": "text",
+      "renderer": "badge",
       "path": "courier.last_tracking.status",
-      "width": 200,
+      "width": 170,
+      "center": true,
       "defaultHidden": true,
-      "visibilityLabelKey": "Order col last tracking status vis"
+      "visibilityLabelKey": "Order col last tracking status vis",
+      "badge": {
+        "variants": {
+          "label_created": {
+            "labelKey": "Tracking status label_created",
+            "color": "secondary"
+          },
+          "collecting": {
+            "labelKey": "Tracking status collecting",
+            "color": "info"
+          },
+          "in_transit": {
+            "labelKey": "Tracking status in_transit",
+            "color": "info"
+          },
+          "out_for_delivery": {
+            "labelKey": "Tracking status out_for_delivery",
+            "color": "primary"
+          },
+          "ready_for_pickup": {
+            "labelKey": "Tracking status ready_for_pickup",
+            "color": "warning"
+          },
+          "delivery_failed": {
+            "labelKey": "Tracking status delivery_failed",
+            "color": "warning"
+          },
+          "delivered": {
+            "labelKey": "Tracking status delivered",
+            "color": "success"
+          },
+          "returning": {
+            "labelKey": "Tracking status returning",
+            "color": "danger"
+          },
+          "returned": {
+            "labelKey": "Tracking status returned",
+            "color": "danger"
+          },
+          "cancelled": {
+            "labelKey": "Tracking status cancelled",
+            "color": "danger"
+          },
+          "unknown": {
+            "labelKey": "Tracking status unknown",
+            "color": "secondary"
+          }
+        },
+        "default": {
+          "color": "secondary"
+        }
+      }
+    },
+    {
+      "id": "last_tracking_movement",
+      "labelKey": "Order col last tracking movement",
+      "renderer": "text",
+      "path": "courier.last_tracking.movement",
+      "width": 220,
+      "defaultHidden": true,
+      "visibilityLabelKey": "Order col last tracking movement vis"
     },
     {
       "id": "last_tracking_description",
