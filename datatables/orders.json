@@ -70,40 +70,52 @@
       "badge": {
         "variants": {
           "processing": {
-            "color": "primary"
+            "color": "primary",
+            "labelKey": "Order status processing"
           },
           "pending": {
-            "color": "warning"
+            "color": "warning",
+            "labelKey": "Order status pending"
           },
           "retrying": {
-            "color": "warning"
+            "color": "warning",
+            "labelKey": "Order status retrying"
           },
           "canceled": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status canceled"
           },
           "completed": {
-            "color": "success"
+            "color": "success",
+            "labelKey": "Order status completed"
           },
           "failed": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status failed"
           },
           "deleted": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status deleted"
           },
           "paid": {
-            "color": "success"
+            "color": "success",
+            "labelKey": "Order status paid"
           },
           "reserved": {
-            "color": "success"
+            "color": "success",
+            "labelKey": "Order status reserved"
           },
           "not_paid": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status not_paid"
           },
           "success": {
-            "color": "success"
+            "color": "success",
+            "labelKey": "Order status success"
           },
           "error": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status error"
           }
         },
         "default": {
@@ -124,31 +136,40 @@
       "badge": {
         "variants": {
           "processing": {
-            "color": "primary"
+            "color": "primary",
+            "labelKey": "Order status processing"
           },
           "pending": {
-            "color": "warning"
+            "color": "warning",
+            "labelKey": "Order status pending"
           },
           "retrying": {
-            "color": "warning"
+            "color": "warning",
+            "labelKey": "Order status retrying"
           },
           "canceled": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status canceled"
           },
           "completed": {
-            "color": "success"
+            "color": "success",
+            "labelKey": "Order status completed"
           },
           "failed": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status failed"
           },
           "deleted": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status deleted"
           },
           "success": {
-            "color": "success"
+            "color": "success",
+            "labelKey": "Order status success"
           },
           "error": {
-            "color": "danger"
+            "color": "danger",
+            "labelKey": "Order status error"
           }
         },
         "default": {
@@ -437,13 +458,13 @@
         },
         "variants": {
           "paid": {
-            "label": "paid",
-            "color": "success"
+            "color": "success",
+            "labelKey": "Order status paid"
           }
         },
         "default": {
-          "label": "not paid",
-          "color": "danger"
+          "color": "danger",
+          "labelKey": "Order status not_paid"
         }
       }
     },
