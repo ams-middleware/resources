@@ -162,6 +162,20 @@
       "help_url": "https://docs.e-middleware.com/administracion/aplicaciones"
     },
     {
+      "id": "admin-scheduler",
+      "title": "Tareas programadas",
+      "icon": "ri-timer-line",
+      "link": "/administration/scheduler",
+      "permission": "SCHEDULER_LIST",
+      "description": "Tareas programadas de todos los clientes y procesos globales: pausar, configurar, ejecutar y detener.",
+      "keywords": [
+        "scheduler",
+        "cron",
+        "jobs",
+        "tareas"
+      ]
+    },
+    {
       "id": "profile",
       "title": "Perfil",
       "link": "/profile",
