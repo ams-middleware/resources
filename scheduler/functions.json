@@ -53,8 +53,8 @@
   },
   {
     "name": "reconcile_platform_stock",
-    "description": "Reenvía a las plataformas el stock de los productos desincronizados",
-    "default_cron": "0 4 * * *",
+    "description": "Reenvía a las plataformas el stock que no se envía hace más de stale_hours (rotación por tramo de stock)",
+    "default_cron": "7 * * * *",
     "args": [
       {
         "name": "client_uid",
@@ -64,11 +64,28 @@
         "description": "Vacío = todos los clientes."
       },
       {
+        "name": "stock",
+        "label": "Tramo de stock",
+        "type": "enum",
+        "options": ["positive", "zero"],
+        "required": false,
+        "description": "positive = productos con stock, zero = en 0. Vacío = todos."
+      },
+      {
+        "name": "stale_hours",
+        "label": "Horas sin enviar",
+        "type": "int",
+        "required": false,
+        "default": "72",
+        "description": "Reenvía las relaciones cuyo último envío de stock tiene más de estas horas (default 72)."
+      },
+      {
         "name": "max_per_client",
         "label": "Tope por cliente",
         "type": "int",
         "required": false,
-        "description": "Productos por cliente y corrida (default 5000). Primero los desincronizados, después los nunca enviados."
+        "default": "1000",
+        "description": "Productos por cliente y corrida (default 1000). Lo que quede lo toma la corrida siguiente."
       }
     ]
   },
