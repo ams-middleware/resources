@@ -12,7 +12,6 @@
         "acronym",
         "color"
       ],
-      "width": 260,
       "hideable": false
     },
     {
@@ -174,10 +173,26 @@
       "id": "actions",
       "labelKey": "Store col actions",
       "renderer": "storeActions",
-      "width": 110,
       "center": true,
       "hideable": false,
-      "displayColumn": true
+      "displayColumn": true,
+      "actions": [
+        {
+          "tooltip": "Editar tienda",
+          "renderer": "button-edit",
+          "url": "/stores/{uid}/edit",
+          "permission": "STORE_UPDATE"
+        },
+        {
+          "tooltip": "Eliminar tienda",
+          "renderer": "button-delete",
+          "permission": "STORE_DELETE"
+        }
+      ],
+      "requestOnlyFields": [
+        "uid",
+        "name"
+      ]
     }
   ]
 }

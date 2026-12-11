@@ -90,6 +90,53 @@
     ]
   },
   {
+    "name": "pull_orders_tracking",
+    "description": "Actualiza el último movimiento del tracking de las órdenes con envío (courier.last_tracking)",
+    "default_cron": "0 * * * *",
+    "filter_module": "order",
+    "args": [
+      {
+        "name": "client_uid",
+        "label": "Cliente (UID)",
+        "type": "string",
+        "required": false,
+        "description": "Vacío = todos los clientes."
+      },
+      {
+        "name": "stale_hours",
+        "label": "Horas desde la última consulta",
+        "type": "int",
+        "required": false,
+        "default": "6",
+        "description": "Re-consulta las órdenes cuyo tracking se consultó hace más de estas horas (default 6)."
+      },
+      {
+        "name": "hot_stale_hours",
+        "label": "Horas (en distribución)",
+        "type": "int",
+        "required": false,
+        "default": "2",
+        "description": "Lo mismo para en distribución, para retirar o visita fallida (default 2)."
+      },
+      {
+        "name": "max_per_client",
+        "label": "Tope por cliente",
+        "type": "int",
+        "required": false,
+        "default": "400",
+        "description": "Órdenes por cliente y corrida (default 400)."
+      },
+      {
+        "name": "max_age_days",
+        "label": "Antigüedad máxima (días)",
+        "type": "int",
+        "required": false,
+        "default": "60",
+        "description": "No consulta órdenes más viejas que esto (default 60)."
+      }
+    ]
+  },
+  {
     "name": "resume_stalled_orders",
     "description": "Arranca el workflow de las órdenes de plataformas externas que quedaron en pending sin él",
     "default_cron": "*/15 * * * *",

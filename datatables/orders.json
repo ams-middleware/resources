@@ -578,13 +578,9 @@
       "visibilityLabelKey": "Order col last tracking status vis",
       "badge": {
         "variants": {
-          "label_created": {
-            "labelKey": "Tracking status label_created",
+          "pending": {
+            "labelKey": "Tracking status pending",
             "color": "secondary"
-          },
-          "collecting": {
-            "labelKey": "Tracking status collecting",
-            "color": "info"
           },
           "in_transit": {
             "labelKey": "Tracking status in_transit",
@@ -594,10 +590,6 @@
             "labelKey": "Tracking status out_for_delivery",
             "color": "primary"
           },
-          "ready_for_pickup": {
-            "labelKey": "Tracking status ready_for_pickup",
-            "color": "warning"
-          },
           "delivery_failed": {
             "labelKey": "Tracking status delivery_failed",
             "color": "warning"
@@ -606,16 +598,8 @@
             "labelKey": "Tracking status delivered",
             "color": "success"
           },
-          "returning": {
-            "labelKey": "Tracking status returning",
-            "color": "danger"
-          },
-          "returned": {
-            "labelKey": "Tracking status returned",
-            "color": "danger"
-          },
-          "cancelled": {
-            "labelKey": "Tracking status cancelled",
+          "not_delivered": {
+            "labelKey": "Tracking status not_delivered",
             "color": "danger"
           },
           "unknown": {
