@@ -92,6 +92,38 @@
       }
     },
     {
+      "id": "plan",
+      "labelKey": "Store col plan",
+      "renderer": "badge",
+      "path": "plan",
+      "width": 120,
+      "center": true,
+      "badge": {
+        "variants": {
+          "basic": {
+            "labelKey": "Store plan basic",
+            "color": "light"
+          },
+          "starter": {
+            "labelKey": "Store plan starter",
+            "color": "info"
+          },
+          "growth": {
+            "labelKey": "Store plan growth",
+            "color": "primary"
+          },
+          "enterprise": {
+            "labelKey": "Store plan enterprise",
+            "color": "success"
+          }
+        },
+        "default": {
+          "labelKey": "Store plan none",
+          "color": "secondary"
+        }
+      }
+    },
+    {
       "id": "country",
       "labelKey": "Store col country",
       "renderer": "titleCaseText",
