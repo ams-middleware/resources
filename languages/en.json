@@ -1210,6 +1210,16 @@
   "Connector system badge help": "System connector: it can be the client's internal assistant and does not appear in its AI module.",
   "Bulk export action": "Export",
   "Bulk export title": "Export",
+  "Bulk process option products": "Products",
+  "Bulk process option inventory": "Stock and price",
+  "Bulk process option multimedia": "Media",
+  "Bulk process option connector": "Connectors",
+  "Bulk process option base": "Base products",
+  "Bulk process option simple": "Variations",
+  "Bulk options detected": "We already selected the information found in the file. You can change the selection:",
+  "Bulk import replicate title": "Base product data is copied to its variations",
+  "Bulk import replicate attributes": "Attributes shared by the base product and its variations take the base value, even if the variation has a different one.",
+  "Bulk import replicate price": "The price set on a base product is applied to all its variations, except those with their own price in the file. Stock is set on each variation: stock on the base is ignored.",
   "Bulk export sheets": "File sheets",
   "Bulk export sheet base": "Base products",
   "Bulk export sheet simple": "Variations",
@@ -1418,5 +1428,8 @@
   "Store form save": "Save changes",
   "Store validation name required": "The store name is required",
   "Store validation acronym required": "The acronym is required",
-  "Store validation acronym format": "The acronym must have 2 to 6 letters or digits, without spaces or symbols"
+  "Store validation acronym format": "The acronym must have 2 to 6 letters or digits, without spaces or symbols",
+  "Bulk process option items": "Items",
+  "Bulk process option payments": "Payments",
+  "Bulk process option price_adjustments": "Price adjustments"
 }

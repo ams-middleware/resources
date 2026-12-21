@@ -1207,6 +1207,16 @@
   "Connector system badge help": "Connector de sistema: puede ser el asistente interno del cliente y no aparece en su módulo AI.",
   "Bulk export action": "Exportar",
   "Bulk export title": "Exportar",
+  "Bulk process option products": "Productos",
+  "Bulk process option inventory": "Stock y precio",
+  "Bulk process option multimedia": "Multimedia",
+  "Bulk process option connector": "Conectores",
+  "Bulk process option base": "Productos base",
+  "Bulk process option simple": "Variaciones",
+  "Bulk options detected": "Ya marcamos la información que encontramos en el archivo. Podés cambiar la selección:",
+  "Bulk import replicate title": "Los datos del producto base se copian a sus variaciones",
+  "Bulk import replicate attributes": "Los atributos que comparten el producto base y sus variaciones quedan con el valor del base, aunque la variación tenga otro.",
+  "Bulk import replicate price": "El precio cargado en un producto base se aplica a todas sus variaciones, salvo a las que traen su propio precio en el archivo. El stock se carga en cada variación: el del base no se tiene en cuenta.",
   "Bulk export sheets": "Hojas del archivo",
   "Bulk export sheet base": "Productos base",
   "Bulk export sheet simple": "Variaciones",
@@ -1415,5 +1425,8 @@
   "Store form save": "Guardar cambios",
   "Store validation name required": "El nombre de la tienda es obligatorio",
   "Store validation acronym required": "El acrónimo es obligatorio",
-  "Store validation acronym format": "El acrónimo debe tener de 2 a 6 letras o números, sin espacios ni símbolos"
+  "Store validation acronym format": "El acrónimo debe tener de 2 a 6 letras o números, sin espacios ni símbolos",
+  "Bulk process option items": "Ítems",
+  "Bulk process option payments": "Pagos",
+  "Bulk process option price_adjustments": "Ajustes de precio"
 }

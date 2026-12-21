@@ -398,5 +398,18 @@
   "Store form save": "Salvar alterações",
   "Store validation name required": "O nome da loja é obrigatório",
   "Store validation acronym required": "O acrônimo é obrigatório",
-  "Store validation acronym format": "O acrônimo deve ter de 2 a 6 letras ou números, sem espaços nem símbolos"
+  "Store validation acronym format": "O acrônimo deve ter de 2 a 6 letras ou números, sem espaços nem símbolos",
+  "Bulk process option products": "Produtos",
+  "Bulk process option inventory": "Estoque e preço",
+  "Bulk process option multimedia": "Multimídia",
+  "Bulk process option connector": "Conectores",
+  "Bulk process option base": "Produtos base",
+  "Bulk process option simple": "Variações",
+  "Bulk options detected": "Já marcamos as informações encontradas no arquivo. Você pode alterar a seleção:",
+  "Bulk import replicate title": "Os dados do produto base são copiados para suas variações",
+  "Bulk import replicate attributes": "Os atributos compartilhados entre o produto base e suas variações ficam com o valor do base, mesmo que a variação tenha outro.",
+  "Bulk import replicate price": "O preço informado em um produto base é aplicado a todas as suas variações, exceto às que têm preço próprio no arquivo. O estoque é informado em cada variação: o do base não é considerado.",
+  "Bulk process option items": "Itens",
+  "Bulk process option payments": "Pagamentos",
+  "Bulk process option price_adjustments": "Ajustes de preço"
 }
