@@ -314,6 +314,25 @@
 			]
 		},
 		{
+			"field": "connectors.direction",
+			"data_type": "string",
+			"element_of": "connectors",
+			"input_type": "select",
+			"display_name": "connector direction",
+			"translation_key": "connector direction",
+			"operators": ["eq", "ne"],
+			"options": [
+				{
+					"value": "inbound",
+					"label": "Entrada"
+				},
+				{
+					"value": "outbound",
+					"label": "Salida"
+				}
+			]
+		},
+		{
 			"field": "connectors.updated_at",
 			"data_type": "datetime",
 			"element_of": "connectors",
