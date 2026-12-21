@@ -163,7 +163,8 @@
 						"cond": {
 							"$and": [
 								{ "$eq": ["$$c.active", true] },
-								{ "$gt": ["$$c.synced_stock", 0] }
+								{ "$gt": ["$$c.synced_stock", 0] },
+								{ "$ne": ["$$c.direction", "inbound"] }
 							]
 						}
 					}
