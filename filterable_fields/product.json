@@ -341,6 +341,40 @@
 			"operators": ["eq", "exists", "not_exists", "gt", "gte", "lt", "lte", "range"]
 		},
 		{
+			"field": "connectors.synced_stock",
+			"data_type": "number",
+			"element_of": "connectors",
+			"input_type": "number",
+			"display_name": "connector synced stock",
+			"translation_key": "connector synced stock",
+			"operators": ["eq", "gt", "gte", "lt", "lte"]
+		},
+		{
+			"field": "connectors.synced_stock_at",
+			"data_type": "datetime",
+			"element_of": "connectors",
+			"display_name": "connector synced stock at",
+			"translation_key": "connector synced stock at",
+			"operators": ["eq", "exists", "not_exists", "gt", "gte", "lt", "lte", "range"]
+		},
+		{
+			"field": "connectors.synced_price",
+			"data_type": "number",
+			"element_of": "connectors",
+			"input_type": "number",
+			"display_name": "connector synced price",
+			"translation_key": "connector synced price",
+			"operators": ["eq", "gt", "gte", "lt", "lte"]
+		},
+		{
+			"field": "connectors.synced_price_at",
+			"data_type": "datetime",
+			"element_of": "connectors",
+			"display_name": "connector synced price at",
+			"translation_key": "connector synced price at",
+			"operators": ["eq", "exists", "not_exists", "gt", "gte", "lt", "lte", "range"]
+		},
+		{
 			"field": "connectors_count",
 			"data_type": "int",
 			"expression": {
