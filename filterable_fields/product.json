@@ -313,6 +313,14 @@
 			]
 		},
 		{
+			"field": "connectors.updated_at",
+			"data_type": "datetime",
+			"element_of": "connectors",
+			"display_name": "connector updated at",
+			"translation_key": "connector updated at",
+			"operators": ["eq", "exists", "not_exists", "gt", "gte", "lt", "lte", "range"]
+		},
+		{
 			"field": "connectors_count",
 			"data_type": "int",
 			"expression": {
